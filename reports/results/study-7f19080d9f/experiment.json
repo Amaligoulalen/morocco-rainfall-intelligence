@@ -1,0 +1,116 @@
+{
+  "run": "study-7f19080d9f",
+  "seed": 42,
+  "data_hash": "a9404f3cc0183c075966127a7fbdecc0cf36e76797eb9b4c79a530f13561b5ee",
+  "gru_enabled": true,
+  "depth_validation_MAE": {
+    "2": 0.6641040071028244,
+    "4": 0.6835777714201816
+  },
+  "features": [
+    "temp_C",
+    "dew_C",
+    "mslp_hPa",
+    "u_ms",
+    "v_ms",
+    "speed_ms",
+    "spread_C",
+    "pressure_change",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_7",
+    "mean_3",
+    "max_3",
+    "mean_7",
+    "max_7",
+    "sin_year",
+    "cos_year"
+  ],
+  "models": {
+    "Linear": {
+      "copy_X": true,
+      "fit_intercept": true,
+      "n_jobs": null,
+      "positive": false
+    },
+    "Forest": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": 8,
+      "max_features": 1.0,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 3,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 100,
+      "n_jobs": 1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "XGBoost": {
+      "objective": "reg:squarederror",
+      "base_score": null,
+      "booster": null,
+      "callbacks": null,
+      "colsample_bylevel": null,
+      "colsample_bynode": null,
+      "colsample_bytree": null,
+      "device": null,
+      "early_stopping_rounds": null,
+      "enable_categorical": false,
+      "eval_metric": null,
+      "feature_types": null,
+      "gamma": null,
+      "grow_policy": null,
+      "importance_type": null,
+      "interaction_constraints": null,
+      "learning_rate": 0.05,
+      "max_bin": null,
+      "max_cat_threshold": null,
+      "max_cat_to_onehot": null,
+      "max_delta_step": null,
+      "max_depth": 2,
+      "max_leaves": null,
+      "min_child_weight": null,
+      "missing": null,
+      "monotone_constraints": null,
+      "multi_strategy": null,
+      "n_estimators": 100,
+      "n_jobs": 1,
+      "num_parallel_tree": null,
+      "random_state": 42,
+      "reg_alpha": null,
+      "reg_lambda": null,
+      "sampling_method": null,
+      "scale_pos_weight": null,
+      "subsample": null,
+      "tree_method": "hist",
+      "validate_parameters": null,
+      "verbosity": null
+    }
+  },
+  "splits": {
+    "test": [
+      "2022-10-19",
+      "2023-12-31",
+      439
+    ],
+    "train": [
+      "2018-01-14",
+      "2021-08-06",
+      1301
+    ],
+    "validation": [
+      "2021-08-07",
+      "2022-10-18",
+      438
+    ]
+  }
+}

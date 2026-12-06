@@ -1,0 +1,11 @@
+region: Marrakech plain
+# west, south, east, north
+bbox: [-8.32, 31.38, -7.88, 31.82]
+era: openmeteo
+pilot: ['2020-01-01', '2020-03-31']
+study: ['2018-01-01', '2023-12-31']
+seed: 42
+wet_mm: 1
+heavy_mm: 10
+train_fraction: 0.60
+validation_fraction: 0.20

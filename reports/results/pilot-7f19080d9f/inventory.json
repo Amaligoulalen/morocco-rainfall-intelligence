@@ -1,0 +1,5894 @@
+[
+  {
+    "file": "era-2020-31.5--8.0.json",
+    "sha256": "fa04428331c349f03a855f47d08a4cbdea769a5431c49ac59d56c286ae0ba8e8",
+    "request": "https://archive-api.open-meteo.com/v1/archive?latitude=31.5&longitude=-8.0&start_date=2020-01-01&end_date=2020-03-31&models=era5&hourly=temperature_2m%2Cdew_point_2m%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m&elevation=nan&cell_selection=nearest&wind_speed_unit=ms&timezone=GMT",
+    "latitude": 31.5,
+    "longitude": -8.0,
+    "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "dew_point_2m": "\u00b0C",
+      "pressure_msl": "hPa",
+      "wind_speed_10m": "m/s",
+      "wind_direction_10m": "\u00b0"
+    },
+    "timezone": "GMT",
+    "hours": 2184
+  },
+  {
+    "file": "era-2020-31.5--8.25.json",
+    "sha256": "089989d38e81cc5b6a4a0795291d80a845d54f3f81a12f4afb8f0ef94684dd28",
+    "request": "https://archive-api.open-meteo.com/v1/archive?latitude=31.5&longitude=-8.25&start_date=2020-01-01&end_date=2020-03-31&models=era5&hourly=temperature_2m%2Cdew_point_2m%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m&elevation=nan&cell_selection=nearest&wind_speed_unit=ms&timezone=GMT",
+    "latitude": 31.5,
+    "longitude": -8.25,
+    "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "dew_point_2m": "\u00b0C",
+      "pressure_msl": "hPa",
+      "wind_speed_10m": "m/s",
+      "wind_direction_10m": "\u00b0"
+    },
+    "timezone": "GMT",
+    "hours": 2184
+  },
+  {
+    "file": "era-2020-31.75--8.0.json",
+    "sha256": "24b0671dd2d5edd63421448ec0d2f83ee9de207668b3a748028d4faf4040fdf4",
+    "request": "https://archive-api.open-meteo.com/v1/archive?latitude=31.75&longitude=-8.0&start_date=2020-01-01&end_date=2020-03-31&models=era5&hourly=temperature_2m%2Cdew_point_2m%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m&elevation=nan&cell_selection=nearest&wind_speed_unit=ms&timezone=GMT",
+    "latitude": 31.75,
+    "longitude": -8.0,
+    "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "dew_point_2m": "\u00b0C",
+      "pressure_msl": "hPa",
+      "wind_speed_10m": "m/s",
+      "wind_direction_10m": "\u00b0"
+    },
+    "timezone": "GMT",
+    "hours": 2184
+  },
+  {
+    "file": "era-2020-31.75--8.25.json",
+    "sha256": "ecbef9d005cbd52128d8731b11b8b8941e995fef8e16874a844fd58f41672bff",
+    "request": "https://archive-api.open-meteo.com/v1/archive?latitude=31.75&longitude=-8.25&start_date=2020-01-01&end_date=2020-03-31&models=era5&hourly=temperature_2m%2Cdew_point_2m%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m&elevation=nan&cell_selection=nearest&wind_speed_unit=ms&timezone=GMT",
+    "latitude": 31.75,
+    "longitude": -8.25,
+    "hourly_units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "dew_point_2m": "\u00b0C",
+      "pressure_msl": "hPa",
+      "wind_speed_10m": "m/s",
+      "wind_direction_10m": "\u00b0"
+    },
+    "timezone": "GMT",
+    "hours": 2184
+  },
+  {
+    "file": "rain-20200101.nc",
+    "sha256": "fa0e31e67239082f7023ad74859e67f34023c0a0b7fedbc2cde12eb63a6a24e6",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200101-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-01",
+      "EndDate": "2020-01-01",
+      "ProductionTime": "2024-01-02T23:34:40.878Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200102.nc",
+    "sha256": "9a9512ca64c6ed53f6252dbc1599bb13a136b977b39996738a1f4ae1747ffbcf",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200102-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-02",
+      "EndDate": "2020-01-02",
+      "ProductionTime": "2024-01-02T23:35:01.679Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200103.nc",
+    "sha256": "559dc732e85df9b2b67e6923c9d1b3ede71ce13abd149032d5dfc7171d4eee41",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200103-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-03",
+      "EndDate": "2020-01-03",
+      "ProductionTime": "2024-01-02T23:35:20.722Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200104.nc",
+    "sha256": "88786cc62038ecc46ed648fdca1a085284bb47dda29f2671246502d682299dbe",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200104-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-04",
+      "EndDate": "2020-01-04",
+      "ProductionTime": "2024-01-02T23:35:41.387Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200105.nc",
+    "sha256": "cf64e90557e0df2b04d43ab20b88cc242456519c683a94eb05d64fcc9516ba2c",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200105-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-05",
+      "EndDate": "2020-01-05",
+      "ProductionTime": "2024-01-02T23:36:02.733Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200106.nc",
+    "sha256": "c078404aaaf68d04bd1cb3734a2390a075649c03bec25fbeeb2d4e68723abf35",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200106-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-06",
+      "EndDate": "2020-01-06",
+      "ProductionTime": "2024-01-02T23:36:23.554Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200107.nc",
+    "sha256": "7f4dacbccc435a64b484f45c961b1b20e334d17192590c03c6b52cfb8ba65fc1",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200107-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-07",
+      "EndDate": "2020-01-07",
+      "ProductionTime": "2024-01-02T23:36:42.414Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200108.nc",
+    "sha256": "0ed4a9725f2c859c6184b693979baee22ef00766128aee2eff48d9892c2e240b",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200108-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-08",
+      "EndDate": "2020-01-08",
+      "ProductionTime": "2024-01-02T23:37:00.701Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200109.nc",
+    "sha256": "e09ec70d56296dfe5712b6cd9e6ce6ebb6348098a6eefa970864150a836c347d",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200109-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-09",
+      "EndDate": "2020-01-09",
+      "ProductionTime": "2024-01-02T23:37:21.457Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200110.nc",
+    "sha256": "bb5493b726976cbbf485c851605ca64ac5024e1a1e027ae612da60790e063b77",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200110-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-10",
+      "EndDate": "2020-01-10",
+      "ProductionTime": "2024-01-02T23:37:41.905Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200111.nc",
+    "sha256": "99ca2b06e6377d1fc40d633f664ed7ad0647dbe6030f12200213433f3874336a",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200111-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-11",
+      "EndDate": "2020-01-11",
+      "ProductionTime": "2024-01-02T23:38:02.740Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200112.nc",
+    "sha256": "121f56d10ddf1853927ddc2490340762681506d92e762c5c53337cdc234212b2",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200112-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-12",
+      "EndDate": "2020-01-12",
+      "ProductionTime": "2024-01-02T23:38:22.628Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200113.nc",
+    "sha256": "be5f60ca74fce4b3c54d563018d94f51ce4b86d21da95c539889d96a06567f9b",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200113-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-13",
+      "EndDate": "2020-01-13",
+      "ProductionTime": "2024-01-02T23:38:40.485Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200114.nc",
+    "sha256": "7784be3b71dd15f96e4331b82e8ebbc94eaaa85f81c1cd62deb4a891b05e49e9",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200114-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-14",
+      "EndDate": "2020-01-14",
+      "ProductionTime": "2024-01-02T23:38:58.789Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200115.nc",
+    "sha256": "fe90c48f0786c88d2fc802a8ad32ccb7a18146f34dee517fb1261df99687cc90",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200115-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-15",
+      "EndDate": "2020-01-15",
+      "ProductionTime": "2024-01-02T23:39:17.840Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200116.nc",
+    "sha256": "f1224e85510e233e542beed4ca6b900aea331710a3b1fb2160a1c8a100ee4d75",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200116-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-16",
+      "EndDate": "2020-01-16",
+      "ProductionTime": "2024-01-02T23:39:36.215Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200117.nc",
+    "sha256": "5b17d6477bdd7d2f20ecd0b5e756bfab6b9ce29aeb96610fc9e14ab25343a5f4",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200117-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-17",
+      "EndDate": "2020-01-17",
+      "ProductionTime": "2024-01-02T23:39:56.707Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200118.nc",
+    "sha256": "b63aae30d7ca0d95d50fb8a2f0dc59d3c534295bb09e408fd3d7e086b16f1dcc",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200118-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-18",
+      "EndDate": "2020-01-18",
+      "ProductionTime": "2024-01-02T23:40:16.224Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200119.nc",
+    "sha256": "f3e03a5969ab248807bb3f2afd0a40d82879834efcbd46e299e6840c065bc75e",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200119-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-19",
+      "EndDate": "2020-01-19",
+      "ProductionTime": "2024-01-02T23:40:34.912Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200120.nc",
+    "sha256": "a896f68c53c6fe18a738d5f2ad90ad5441f0586ce4fb3b448a3da292311ea5d9",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200120-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-20",
+      "EndDate": "2020-01-20",
+      "ProductionTime": "2024-01-02T23:40:54.529Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200121.nc",
+    "sha256": "a872fb5149873e1c3df8b5f2f3302b2e4a95469918ecac7c72eb8f92245b4015",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200121-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-21",
+      "EndDate": "2020-01-21",
+      "ProductionTime": "2024-01-02T23:41:13.642Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200122.nc",
+    "sha256": "557cd95a8facc8b756f4497b879d2408c381e44e3c546150b6f85d88153365f0",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200122-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-22",
+      "EndDate": "2020-01-22",
+      "ProductionTime": "2024-01-02T23:41:32.425Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200123.nc",
+    "sha256": "0292af13c056b64741e29a19e0a2563bfb9005523300bd78e48d2f27d3008169",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200123-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-23",
+      "EndDate": "2020-01-23",
+      "ProductionTime": "2024-01-02T23:41:51.601Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200124.nc",
+    "sha256": "c1c9998aa8bca53aa0f06cf015aab6d1c3dce4060cf5c3a2bab51fe8124ce889",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200124-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-24",
+      "EndDate": "2020-01-24",
+      "ProductionTime": "2024-01-02T23:42:09.650Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200125.nc",
+    "sha256": "8a4e06f28a9f4ba07409abcefc17b6b91dcc9fef9858645838876ce1db83360e",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200125-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-25",
+      "EndDate": "2020-01-25",
+      "ProductionTime": "2024-01-02T23:42:28.558Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200126.nc",
+    "sha256": "f7738abeb0b6c378a96dab9c07e40815c6f690138551403bca83614336762218",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200126-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-26",
+      "EndDate": "2020-01-26",
+      "ProductionTime": "2024-01-02T23:42:46.305Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200127.nc",
+    "sha256": "10276141c0cfb8b8fdfa6862d82a2bac0bb3695a381411a4f38d36190a2065d2",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200127-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-27",
+      "EndDate": "2020-01-27",
+      "ProductionTime": "2024-01-02T23:43:04.956Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200128.nc",
+    "sha256": "899342141afe4c23f189cd7e1ca629fdab22048bf2f5f81fd34b3cfbb96973cb",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200128-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-28",
+      "EndDate": "2020-01-28",
+      "ProductionTime": "2024-01-02T23:43:25.116Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200129.nc",
+    "sha256": "6fb3084baf4967e2ab5da301b27805110f054b4fb5ecc63d96ada3f7d2e7979d",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200129-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-29",
+      "EndDate": "2020-01-29",
+      "ProductionTime": "2024-01-02T23:43:45.395Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200130.nc",
+    "sha256": "0cd0ebb771856e3ac451ee843c2d35650354f60fd4e48cac084447bdba7944ea",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200130-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-30",
+      "EndDate": "2020-01-30",
+      "ProductionTime": "2024-01-02T23:44:05.573Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200131.nc",
+    "sha256": "4c2095e35bf097c8eac9dd1e1180965a0a40c44bda2171896102a3c15ba5bf5c",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200131-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-01-31",
+      "EndDate": "2020-01-31",
+      "ProductionTime": "2024-01-02T23:44:24.126Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200201.nc",
+    "sha256": "8a9716fba18e3d5df0483ebb15e2350bcede501af16bc76d4e3b350d6e493a46",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200201-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-01",
+      "EndDate": "2020-02-01",
+      "ProductionTime": "2024-01-02T23:44:44.745Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200202.nc",
+    "sha256": "d288b8388afaee6f068cc2620881db95e525ab7d2125f9d16809588cf707b87a",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200202-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-02",
+      "EndDate": "2020-02-02",
+      "ProductionTime": "2024-01-02T23:45:03.607Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200203.nc",
+    "sha256": "5525104644a433490dd7f168b08c2360e7bdaece8accbe3543333d83f97ae73e",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200203-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-03",
+      "EndDate": "2020-02-03",
+      "ProductionTime": "2024-01-02T23:45:23.296Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200204.nc",
+    "sha256": "6a7f09525245d7b8b55d77e06610289ae5c3d3a594aa98cf109708c7defb3506",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200204-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-04",
+      "EndDate": "2020-02-04",
+      "ProductionTime": "2024-01-02T23:45:42.426Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200205.nc",
+    "sha256": "c61eeaa4e47ed93f8f703ba3a278b118b6a04835294110c7d7ef9ae05c424d02",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200205-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-05",
+      "EndDate": "2020-02-05",
+      "ProductionTime": "2024-01-02T23:46:02.187Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200206.nc",
+    "sha256": "e1f82d36b9c652857ba9071a2f8799f995836ce0f83d624ac5bda837b3917ce9",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200206-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-06",
+      "EndDate": "2020-02-06",
+      "ProductionTime": "2024-01-02T23:46:21.946Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200207.nc",
+    "sha256": "cedc71c872c27cf52875a85c2d930e2575d0481aa243e37257a55e7524df7994",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200207-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-07",
+      "EndDate": "2020-02-07",
+      "ProductionTime": "2024-01-02T23:46:41.010Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200208.nc",
+    "sha256": "8193b40cd56bcb55c3612f42c05d91efed56e87ae545e79ef69f1e9fbfff521f",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200208-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-08",
+      "EndDate": "2020-02-08",
+      "ProductionTime": "2024-01-02T23:47:00.504Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200209.nc",
+    "sha256": "f1177964e3f85f9a01477811f3c6c90f44d2ca15977a1431c6568bfaeee9ac2e",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200209-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-09",
+      "EndDate": "2020-02-09",
+      "ProductionTime": "2024-01-02T23:47:19.894Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200210.nc",
+    "sha256": "d6d8c2131a4fe07124ec7e832e070af1bcdee838ec1d977f6a58d17da5392038",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200210-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-10",
+      "EndDate": "2020-02-10",
+      "ProductionTime": "2024-01-02T23:47:40.070Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200211.nc",
+    "sha256": "ad8d53e92f8a320b80523dee9fb6b403228ffe5a02f33a2b81943f86877031f4",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200211-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-11",
+      "EndDate": "2020-02-11",
+      "ProductionTime": "2024-01-02T23:48:00.858Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200212.nc",
+    "sha256": "bc2d2165c5034f279e1887667ad494904a4eb57448a0f8708fd45578f917d886",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200212-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-12",
+      "EndDate": "2020-02-12",
+      "ProductionTime": "2024-01-02T23:48:21.107Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200213.nc",
+    "sha256": "52ef778081a6889d1427396a3770bfa4ab383891840ccace621d05b5f041b6bb",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200213-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-13",
+      "EndDate": "2020-02-13",
+      "ProductionTime": "2024-01-02T23:48:41.551Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200214.nc",
+    "sha256": "3c370413733006955c56e3d4e49788c6ec3545c53afd6c03a4847f53ada61e3b",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200214-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-14",
+      "EndDate": "2020-02-14",
+      "ProductionTime": "2024-01-02T23:49:00.581Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200215.nc",
+    "sha256": "e73446fb6b67e63c3ef00820759d2bdb5c16982d710b698584f1df65537fd93d",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200215-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-15",
+      "EndDate": "2020-02-15",
+      "ProductionTime": "2024-01-02T23:49:20.055Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200216.nc",
+    "sha256": "fcc5a3e0849ffc899065b27b14e91a4eb5138fe155b68841801633b460869817",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200216-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-16",
+      "EndDate": "2020-02-16",
+      "ProductionTime": "2024-01-02T23:49:38.538Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200217.nc",
+    "sha256": "ecebdfee1504533bae46f78395c10d99bf7c090db336a27c79e54b7729d57831",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200217-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-17",
+      "EndDate": "2020-02-17",
+      "ProductionTime": "2024-01-02T23:49:58.926Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200218.nc",
+    "sha256": "9f485ac37c828b841f0a055ddcf052a44042a60f0900a3f7207c40932a75e019",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200218-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-18",
+      "EndDate": "2020-02-18",
+      "ProductionTime": "2024-01-02T23:50:18.264Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200219.nc",
+    "sha256": "a5fae863538fdf2084f980a5ceb1bb6eaed7920be882a60810fafecf9cbd1c98",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200219-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-19",
+      "EndDate": "2020-02-19",
+      "ProductionTime": "2024-01-02T23:50:38.850Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200220.nc",
+    "sha256": "3ade12a9f85c61dc04dc2d895dd22b5efd1909c2be837afe6d48386c71716857",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200220-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-20",
+      "EndDate": "2020-02-20",
+      "ProductionTime": "2024-01-02T23:50:57.955Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200221.nc",
+    "sha256": "02088b6712e0871e34345833a47063de703a93593401b78414a76cd83c89e5ed",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200221-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-21",
+      "EndDate": "2020-02-21",
+      "ProductionTime": "2024-01-02T23:51:18.154Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200222.nc",
+    "sha256": "e66520916c13877cd0e18ac437471eae8b6764610e4df0a0e3f86cd8c3557d6e",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200222-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-22",
+      "EndDate": "2020-02-22",
+      "ProductionTime": "2024-01-02T23:51:38.561Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200223.nc",
+    "sha256": "84d558b0ca9cf12a475880f04db72f095d2ca0baa7f9f90a98bf73ed9443ac1d",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200223-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-23",
+      "EndDate": "2020-02-23",
+      "ProductionTime": "2024-01-02T23:51:58.155Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200224.nc",
+    "sha256": "b9dc4d7c53f75d6fadff62e2c7a87b0609d4f0fcffba12962e3eaca743459809",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200224-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-24",
+      "EndDate": "2020-02-24",
+      "ProductionTime": "2024-01-02T23:52:17.799Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200225.nc",
+    "sha256": "353b6b33ed3cc0d8f0980c173acd7c7b89ab5510c84cb3e6fa7c43215cdfec96",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200225-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-25",
+      "EndDate": "2020-02-25",
+      "ProductionTime": "2024-01-02T23:52:36.499Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200226.nc",
+    "sha256": "a49c4989c9ad7eba5e8d36ccbe78d3dff0030b9b888605b1eab501eac8c9c2fa",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200226-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-26",
+      "EndDate": "2020-02-26",
+      "ProductionTime": "2024-01-02T23:52:56.018Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200227.nc",
+    "sha256": "706fd955808a9507997be8197b8fc70074a982bb07a45bec12d5d377ae261cc5",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200227-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-27",
+      "EndDate": "2020-02-27",
+      "ProductionTime": "2024-01-02T23:53:14.134Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200228.nc",
+    "sha256": "f53eb7387d6ba3d52df1b39b4ff4efc76be66d02681e34f98d45eecb6822b3a2",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200228-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-28",
+      "EndDate": "2020-02-28",
+      "ProductionTime": "2024-01-02T23:53:32.927Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200229.nc",
+    "sha256": "ad0629e1001d8375e05204bd77df24c75528c2ed9a90b93bc94a35f7002b22d5",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200229-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-02-29",
+      "EndDate": "2020-02-29",
+      "ProductionTime": "2024-01-02T23:53:50.816Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200301.nc",
+    "sha256": "afa5b0d1e5994e6cadb1c4bcc9dc128cb00920eb2f4ad4202059936be2ad8926",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200301-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-01",
+      "EndDate": "2020-03-01",
+      "ProductionTime": "2024-01-02T23:54:08.773Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200302.nc",
+    "sha256": "20c04a4e32e8f536e5e8af4d427b85f1dd3c4c447ba024d1c48fc0f1036bd9aa",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200302-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-02",
+      "EndDate": "2020-03-02",
+      "ProductionTime": "2024-01-02T23:54:28.175Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200303.nc",
+    "sha256": "7b87feff81edf33db552531f239c96be08b671d915f889f1d21890afb6655ef1",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200303-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-03",
+      "EndDate": "2020-03-03",
+      "ProductionTime": "2024-01-02T23:54:48.316Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200304.nc",
+    "sha256": "5633caefe61b86b4dc4616549fea7b6da189d58a67770b5340840bffabb6337e",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200304-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-04",
+      "EndDate": "2020-03-04",
+      "ProductionTime": "2024-01-02T23:55:06.508Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200305.nc",
+    "sha256": "1b987caa587c9e7c0b8c4df195aeb4bd6756c278053dc07abbfe2c1f531db623",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200305-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-05",
+      "EndDate": "2020-03-05",
+      "ProductionTime": "2024-01-02T23:55:26.081Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200306.nc",
+    "sha256": "601c3cb3807727c84397b63ee6fb5f22573810eae8af927d300aa3d1703a528e",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200306-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-06",
+      "EndDate": "2020-03-06",
+      "ProductionTime": "2024-01-02T23:55:45.918Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200307.nc",
+    "sha256": "9efdb1e66da44347cec45c81cdcea6b5bb5b65217cdc2a8fca94b560caa80b82",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200307-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-07",
+      "EndDate": "2020-03-07",
+      "ProductionTime": "2024-01-02T23:56:04.859Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200308.nc",
+    "sha256": "c4d00060915c854730ef4db3e9dddc88018a4c5d5fb1e343dace85e196bb3f72",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200308-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-08",
+      "EndDate": "2020-03-08",
+      "ProductionTime": "2024-01-02T23:56:24.888Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200309.nc",
+    "sha256": "88a5b26b44ab737b5b95b035d0c7572d348237fb3f063d10bdada7167eb726d1",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200309-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-09",
+      "EndDate": "2020-03-09",
+      "ProductionTime": "2024-01-02T23:56:43.811Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200310.nc",
+    "sha256": "e1791fca393048bddf8ed35913c0da392c83cf789a69e3f795d61407e89b91e0",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200310-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-10",
+      "EndDate": "2020-03-10",
+      "ProductionTime": "2024-01-02T23:57:03.196Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200311.nc",
+    "sha256": "f087b03f109e399e0c00bb75d9cf72806f0583161855094b385b15da96d689e1",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200311-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-11",
+      "EndDate": "2020-03-11",
+      "ProductionTime": "2024-01-02T23:57:22.076Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200312.nc",
+    "sha256": "ef0ed75d85b1d372e37483d5a374eb702217e113a81d45a8064d94b697ab9965",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200312-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-12",
+      "EndDate": "2020-03-12",
+      "ProductionTime": "2024-01-02T23:57:43.297Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200313.nc",
+    "sha256": "b2d579e21dc88466cf4e93a1e6f5a15ac164628f2d998e7d2f310410626b313b",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200313-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-13",
+      "EndDate": "2020-03-13",
+      "ProductionTime": "2024-01-02T23:58:03.423Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200314.nc",
+    "sha256": "c91a958bd04a6d9555c62bbcd34a99feb2fafe87d18a6282083ec320bfae7c67",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200314-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-14",
+      "EndDate": "2020-03-14",
+      "ProductionTime": "2024-01-02T23:58:21.677Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200315.nc",
+    "sha256": "49590b0753a59c80b3a7a29d1662b46188dff69e5ab300ce386267a09b8bf91c",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200315-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-15",
+      "EndDate": "2020-03-15",
+      "ProductionTime": "2024-01-02T23:58:40.578Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200316.nc",
+    "sha256": "f3f5ce14a8856741f12b8243f1711d4cbbc1c6d8ac444d9d55a7416ecc10f0f6",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200316-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-16",
+      "EndDate": "2020-03-16",
+      "ProductionTime": "2024-01-02T23:58:58.818Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200317.nc",
+    "sha256": "10713a6e9a1e525c5e1cd37fd2af6faefd1774a85466a2c3df1810d08481240a",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200317-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-17",
+      "EndDate": "2020-03-17",
+      "ProductionTime": "2024-01-02T23:59:17.876Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200318.nc",
+    "sha256": "ae50d2e031663e7e93ab2035371f581fdc7f6bd4529ebbd7bed1ac34420f07f4",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200318-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-18",
+      "EndDate": "2020-03-18",
+      "ProductionTime": "2024-01-02T23:59:38.181Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200319.nc",
+    "sha256": "bead115b9a755f1118910acadf8989bbf7ac5e319434e52ab45b5bbac8645d9b",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200319-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-19",
+      "EndDate": "2020-03-19",
+      "ProductionTime": "2024-01-02T23:59:58.623Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200320.nc",
+    "sha256": "d1d7601df8530ff09f5e8c505972a6e4694b4492d4a6631d0b6be2525b5abd4a",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200320-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-20",
+      "EndDate": "2020-03-20",
+      "ProductionTime": "2024-01-03T00:00:44.006Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200321.nc",
+    "sha256": "2c7e74294003be113bc952ec7731126e01736315fd99b12bc5bc8043b7b3b6fc",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200321-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-21",
+      "EndDate": "2020-03-21",
+      "ProductionTime": "2024-01-03T00:01:13.828Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200322.nc",
+    "sha256": "e166f1e3f05837ff5904f1da4e51bc20cd223a8930cf40acac0a6d57f3701691",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200322-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-22",
+      "EndDate": "2020-03-22",
+      "ProductionTime": "2024-01-03T00:01:38.829Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200323.nc",
+    "sha256": "94137a7c583e58c41b612bea8642fcfdf9a6ff81b789b20fb3d564e7ef0895d5",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200323-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-23",
+      "EndDate": "2020-03-23",
+      "ProductionTime": "2024-01-03T00:01:58.719Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200324.nc",
+    "sha256": "956074e87f93feca8f0a8bcb14962106f32018f1d01d9e074beff4922082453a",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200324-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-24",
+      "EndDate": "2020-03-24",
+      "ProductionTime": "2024-01-03T00:02:17.375Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200325.nc",
+    "sha256": "3b99fa099751928e8fd01043fc591f205fe468635bc6365844b616b988aefc9a",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200325-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-25",
+      "EndDate": "2020-03-25",
+      "ProductionTime": "2024-01-03T00:02:36.119Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200326.nc",
+    "sha256": "edbef96dd9d3e1bb33fd3cf5cad64943308932249c29ee6186f29397b0f9198b",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200326-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-26",
+      "EndDate": "2020-03-26",
+      "ProductionTime": "2024-01-03T00:02:55.439Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200327.nc",
+    "sha256": "b78db01d15cc312539bd1c8ab324528dc56bf6cfa18069fc5638e470e374d6a2",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200327-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-27",
+      "EndDate": "2020-03-27",
+      "ProductionTime": "2024-01-03T00:03:15.391Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200328.nc",
+    "sha256": "7af08ba638a9c8bd6bced92e105104f207d64dbec50c24a722e636ae6682e7a2",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200328-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-28",
+      "EndDate": "2020-03-28",
+      "ProductionTime": "2024-01-03T00:03:34.374Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200329.nc",
+    "sha256": "b011d11f9307c9444d02ef074de05b194f49c73965e0b8d4d1ce14e3a49a2b16",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200329-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-29",
+      "EndDate": "2020-03-29",
+      "ProductionTime": "2024-01-03T00:03:54.181Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200330.nc",
+    "sha256": "1bcc06b73d411741f822b6c4a774c9c1de0abb849c9144aae6d206099bbcac79",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200330-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-30",
+      "EndDate": "2020-03-30",
+      "ProductionTime": "2024-01-03T00:04:12.590Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  },
+  {
+    "file": "rain-20200331.nc",
+    "sha256": "3d706d6f60b9855df2c1be271a57407c2aaffb51b5180798c6b4c1903e915d1a",
+    "request": "https://opendap.earthdata.nasa.gov/collections/C2723754864-GES_DISC/granules/GPM_3IMERGDF.07%3A3B-DAY.MS.MRG.3IMERG.20200331-S000000-E235959.V07B.nc4.nc4?time,lon[1717:1:1720],lat[1214:1:1217],precipitation[0:1:0][1717:1:1720][1214:1:1217],randomError[0:1:0][1717:1:1720][1214:1:1217]",
+    "dims": {
+      "lon": 4,
+      "time": 1,
+      "lat": 4
+    },
+    "attributes": {
+      "title": "GPM IMERG Final Precipitation L3 1 day 0.1 degree x 0.1 degree (GPM_3IMERGDF)",
+      "DOI": "10.5067/GPM/IMERGDF/DAY/07",
+      "BeginDate": "2020-03-31",
+      "EndDate": "2020-03-31",
+      "ProductionTime": "2024-01-03T00:04:31.383Z"
+    },
+    "variables": {
+      "lon": {
+        "units": "degrees_east",
+        "long_name": "Longitude",
+        "fill": null,
+        "dims": [
+          "lon"
+        ]
+      },
+      "time": {
+        "standard_name": "time",
+        "long_name": "time",
+        "bounds": "time_bnds",
+        "fill": null,
+        "dims": [
+          "time"
+        ]
+      },
+      "lat": {
+        "units": "degrees_north",
+        "long_name": "Latitude",
+        "fill": null,
+        "dims": [
+          "lat"
+        ]
+      },
+      "precipitation": {
+        "units": "mm/day",
+        "long_name": "Daily mean precipitation rate (combined microwave-IR) estimate. Formerly precipitationCal.",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      },
+      "randomError": {
+        "units": "mm/day",
+        "long_name": "Root-mean-square error estimate for combined microwave-IR daily precipitation rate",
+        "fill": "-9999.9",
+        "dims": [
+          "time",
+          "lon",
+          "lat"
+        ]
+      }
+    }
+  }
+]

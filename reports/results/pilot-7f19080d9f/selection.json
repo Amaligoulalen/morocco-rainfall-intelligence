@@ -1,0 +1,21 @@
+{
+  "region": "Marrakech plain",
+  "bbox": [
+    -8.32,
+    31.38,
+    -7.88,
+    31.82
+  ],
+  "era": "openmeteo",
+  "period": "pilot",
+  "key": "pilot-7f19080d9f",
+  "wet_mm": 1,
+  "heavy_mm": 10,
+  "seed": 42,
+  "train_fraction": 0.6,
+  "validation_fraction": 0.2,
+  "dates": [
+    "2020-01-01",
+    "2020-03-31"
+  ]
+}
